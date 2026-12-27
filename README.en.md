@@ -2,7 +2,7 @@
 
 # muse-best-rules
 
-**Field-tested house rules for personal AI agents** — a curated set of operating rules, routines, and checklists that grew out of one long-running collaboration between a human and their personal agent.
+**Field-tested house rules for personal AI agents**
 
 [日本語版](README.md) / [中文全文](README.zh.md)
 

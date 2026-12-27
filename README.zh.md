@@ -2,7 +2,7 @@
 
 # muse-best-rules
 
-**给个人 AI Agent 的、经实战检验的规矩集**——一套由一位使用者与其个人 Agent 在长期协作中一手长出来的操作规矩、制度与检查清单。
+**给个人 AI Agent 的、经实战检验的规矩集**
 
 [日本語版](README.md) / [English version](README.en.md)
 
