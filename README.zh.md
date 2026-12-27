@@ -44,9 +44,15 @@
 - **空白模板**（[templates/](templates/)）——规矩册模板、记忆核心模板、足迹记录表、毕业评审表、委派检品表
 - **推荐依赖**（[docs/RECOMMENDED.zh.md](docs/RECOMMENDED.zh.md)）——只放第三方作品的链接与许可证，不打包收录
 
-### 后续批次
+### 第三批（v0.3）——领域包（可选）
 
-- **v0.3**——领域包，置于 `domain/` 目录：设计工作流、AI 视频工作流、翻译与转写质检
+置于 `domain/` 目录的领域专用包，与通用包分开放置，按需取用即可。
+
+| 技能包 | 内容 |
+|---|---|
+| [design-workflow](domain/design-workflow/SKILL.zh.md) | 设计工作流：先写令牌文档再动手、反模板纪律、可用数值核对的完成标准 |
+| [ai-video-workflow](domain/ai-video-workflow/SKILL.zh.md) | AI 视频工作流：用参考图锁定角色、生成前先示规格与预计消耗并经确认、连续播放验收 |
+| [translation-qa](domain/translation-qa/SKILL.zh.md) | 翻译与转写质检：参考译文只作质检、绝不照搬；埋没语音标存疑，不断言无台词 |
 
 ## 用法
 

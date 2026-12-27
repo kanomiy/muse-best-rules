@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3 (2026-12-27)
+
+Third batch — the domain packs, under `domain/` and optional (domain-specific, kept separate from the general packs; take only the ones you need):
+
+- `design-workflow` — tokens written down before building; an anti-template discipline; finish standards that can be checked numerically.
+- `ai-video-workflow` — characters locked to reference images; spec and expected cost presented for approval before generating; acceptance by continuous playback.
+- `translation-qa` — reference translations used for QC only, never copied; buried speech marked doubtful, never declared absent.
+
 ## v0.2 (2026-12-27)
 
 Second batch — four more packs:
@@ -21,7 +29,3 @@ First batch — the four general packs:
 - `delegation-qa` — delegation priced by inspection cost; the three-line inspection procedure; pilot-first batching; judge canaries and judgement debt.
 
 Plus: trilingual READMEs and skill packs (Japanese first, then English, then Chinese — `SKILL.md` / `SKILL.en.md` / `SKILL.zh.md`), MIT license, and the sanitization checklist every release must pass.
-
-## Planned
-
-- v0.3 — domain packs under `domain/`: design workflow; AI video workflow; translation & transcription QA.

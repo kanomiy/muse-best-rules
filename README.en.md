@@ -44,9 +44,15 @@ Each pack ships in three full versions, in this order: `SKILL.md` (Japanese, the
 - **Blank templates** ([templates/](templates/)) — rulebook template, memory core template, footprint log, graduation review sheet, delegation inspection sheet
 - **Recommended dependencies** ([docs/RECOMMENDED.en.md](docs/RECOMMENDED.en.md)) — links and licenses for third-party work only; nothing is repackaged
 
-### Coming in later batches
+### Batch 3 (v0.3) — domain packs (optional)
 
-- **v0.3** — domain packs under `domain/`: design workflow, AI video workflow, translation & transcription QA
+Domain-specific packs under the `domain/` directory, kept separate from the general packs — take only the ones you need.
+
+| Pack | What it covers |
+|---|---|
+| [design-workflow](domain/design-workflow/SKILL.en.md) | How design work proceeds: tokens written down before building, an anti-template discipline, and finish standards you can check numerically |
+| [ai-video-workflow](domain/ai-video-workflow/SKILL.en.md) | Making AI video: locking characters to reference images, presenting the spec and expected cost for approval before generating, acceptance by continuous playback |
+| [translation-qa](domain/translation-qa/SKILL.en.md) | QA for translation and transcription: reference translations used for QC only, never copied; buried speech marked doubtful, never declared absent |
 
 ## How to use
 
