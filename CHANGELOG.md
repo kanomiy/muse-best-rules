@@ -1,6 +1,17 @@
 # Changelog
 
-## v0.1 (unreleased)
+## v0.2 (2026-12-27)
+
+Second batch — four more packs:
+
+- `routing-and-channels` — work a browser can finish stays in the browser; only steps a browser cannot reach go to the local device; sign-in state and delivery destination settled before dispatch.
+- `multi-agent-collaboration` — role splits across agents; how handoffs are written; reconciling premises only one side knows; stopping when accounts conflict.
+- `public-release-safety` — scanning for personal information and identifiers before publishing; the sanitization checklist run in full; the line around material that must never go public.
+- `proactive-messaging` — grading proactive messages; what is worth sending and what stays silent; how timing and frequency are decided.
+
+Plus: the blank templates set (rulebook template, memory core template, footprint log, graduation review sheet, delegation inspection sheet), the recommended-dependencies page (links and licenses only — third-party work is never repackaged here), and the sanitization checklist, now maintained in English only.
+
+## v0.1 (2026-12-27)
 
 First batch — the four general packs:
 
@@ -9,9 +20,8 @@ First batch — the four general packs:
 - `memory-architecture` — core + scene files + index; quality-driven maintenance; keep the "why" through compression; lessons judged by denominator; the learning-candidate adoption process.
 - `delegation-qa` — delegation priced by inspection cost; the three-line inspection procedure; pilot-first batching; judge canaries and judgement debt.
 
-Plus: trilingual READMEs and skill packs (Japanese first, then English, then Chinese — `SKILL.md` / `SKILL.en.md` / `SKILL.zh.md`), MIT licence, and the sanitization checklist every release must pass.
+Plus: trilingual READMEs and skill packs (Japanese first, then English, then Chinese — `SKILL.md` / `SKILL.en.md` / `SKILL.zh.md`), MIT license, and the sanitization checklist every release must pass.
 
 ## Planned
 
-- v0.2 — channel routing; multi-agent collaboration; public-release safety; proactive messaging; blank templates; recommended-dependencies page (links only).
 - v0.3 — domain packs under `domain/`: design workflow; AI video workflow; translation & transcription QA.

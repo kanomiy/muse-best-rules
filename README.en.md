@@ -32,9 +32,20 @@ If a rule here has no failure story behind it, it does not belong here.
 
 Each pack ships in three full versions, in this order: `SKILL.md` (Japanese, the default file, loadable as an agent skill), `SKILL.en.md` (full English version), and `SKILL.zh.md` (full Chinese version). The three versions are kept in sync; a change to one is a change to all.
 
+### Batch 2 (v0.2)
+
+| Pack | What it covers |
+|---|---|
+| [routing-and-channels](skills/routing-and-channels/SKILL.en.md) | Routing work to the right channel: work a browser can finish stays in the browser; only the steps a browser cannot reach go to the local device. Sign-in state and the delivery destination are settled before anything starts |
+| [multi-agent-collaboration](skills/multi-agent-collaboration/SKILL.en.md) | Dividing work among several agents: role splits, how handoffs are written, reconciling premises only one side knows, and how to stop when accounts conflict |
+| [public-release-safety](skills/public-release-safety/SKILL.en.md) | Safety checks before publishing: scanning for personal information and identifiers, running every item of the sanitization checklist, and the line around material that must never go public |
+| [proactive-messaging](skills/proactive-messaging/SKILL.en.md) | Grading proactive messages: the line between what is worth sending and what stays silent, and how timing and frequency are decided |
+
+- **Blank templates** ([templates/](templates/)) — rulebook template, memory core template, footprint log, graduation review sheet, delegation inspection sheet
+- **Recommended dependencies** ([docs/RECOMMENDED.en.md](docs/RECOMMENDED.en.md)) — links and licenses for third-party work only; nothing is repackaged
+
 ### Coming in later batches
 
-- **v0.2** — channel routing, multi-agent collaboration, public-release safety, proactive messaging, plus blank templates (rulebook template, memory core template, footprint log, graduation review sheet, delegation inspection sheet)
 - **v0.3** — domain packs under `domain/`: design workflow, AI video workflow, translation & transcription QA
 
 ## How to use

@@ -32,9 +32,20 @@
 
 每个技能包都有三个全文版本，顺序为日、英、中：`SKILL.md`（日语，默认文件，可直接作为 Agent 技能加载）、`SKILL.en.md`（英文全文）、`SKILL.zh.md`（中文全文）。三版同步维护，改一版即改另两版。
 
+### 第二批（v0.2）
+
+| 技能包 | 内容 |
+|---|---|
+| [routing-and-channels](skills/routing-and-channels/SKILL.zh.md) | 通道路由：能在浏览器里办完的工作就走浏览器，浏览器够不着的步骤才转到本地设备；动手之前先定登录状态与成果的交付落点 |
+| [multi-agent-collaboration](skills/multi-agent-collaboration/SKILL.zh.md) | 多 Agent 的分工与协作：角色划分、交接怎么写、只有一方知道的前提如何对齐、说法冲突时如何停下来 |
+| [public-release-safety](skills/public-release-safety/SKILL.zh.md) | 对外发布前的安检：扫描个人信息与标识符的混入、脱敏清单逐项跑完、绝不可公开素材的红线 |
+| [proactive-messaging](skills/proactive-messaging/SKILL.zh.md) | 主动消息分级：什么值得发、什么保持静默的界线，以及发送时机与频率如何定 |
+
+- **空白模板**（[templates/](templates/)）——规矩册模板、记忆核心模板、足迹记录表、毕业评审表、委派检品表
+- **推荐依赖**（[docs/RECOMMENDED.zh.md](docs/RECOMMENDED.zh.md)）——只放第三方作品的链接与许可证，不打包收录
+
 ### 后续批次
 
-- **v0.2**——通道路由、多 Agent 协作、对外发布安全、主动消息分级，外加空白模板（规矩册模板、记忆核心模板、足迹记录表、毕业评审表、委派检品表）
 - **v0.3**——领域包，置于 `domain/` 目录：设计工作流、AI 视频工作流、翻译与转写质检
 
 ## 用法
